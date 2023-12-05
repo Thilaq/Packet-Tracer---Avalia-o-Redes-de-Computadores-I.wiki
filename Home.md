@@ -1,3 +1,21 @@
+-------------------------------------------------------------
+                        Instituto Federal de Educação, Ciência e Tecnologia do Maranhão (IFMA)
+-------------------------------------------------------------
+Nome: Thiago Lima de Aquino
+Matrícula: [Número da Matrícula]
+Curso: Ciência da Computação
+Disciplina: Redes de Computadores I
+Professor: Paulo Henrique Sousa Barbosa
+
+**Introdução:**
+
+Caro Professor Paulo Henrique Sousa Barbosa,
+
+Espero que este documento encontre-o bem. A seguir, apresento as respostas referentes às atividades propostas na disciplina Redes de Computadores I. Estou dedicando-me ao máximo para compreender os conceitos e aplicá-los da melhor maneira possível.
+
+Atenciosamente,
+Thiago Lima de Aquino
+
 1) Na Empresa EHNOS, o proprietário quer que todos os computadores da empresa estejam
 conectados em rede com internet. Diante de problema, contratou você que é o responsável
 por tecnologia para organizar e montar toda a rede!
@@ -189,4 +207,4 @@ simulação
 ![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/222b4e61-2287-4ea6-8561-3af203341663)
 ![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/b5765e03-7081-49b7-93b1-b39d9f8c3875)
 
-após um tempo começou a ter alguns sucessos nos pings 
+após um tempo começou a ter alguns sucessos nos pings.

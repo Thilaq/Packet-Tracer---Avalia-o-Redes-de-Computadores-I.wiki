@@ -76,13 +76,31 @@ c) Realizar os testes de Ping entre todos os computadores e descrever os resulta
 d) Entre em modo simulação, realize os testes de Ping entre todos os computadores e descrever os resultados.
 
 Conecte os switches ao roteador. Cada switch deve ser conectado a uma porta LAN do roteador.
-![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/137c6cc8-9582-4c13-a457-7a4de5c34970)
+
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/46b6e941-441e-4935-987c-306413c28f45)
+
 
 Conecte os hubs aos switches. Cada hub deve ser conectado a duas portas LAN do switch.
+
 ![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/7edda11d-c48f-4316-a1c8-58c3bdd39ad8)
 
 
 Conecte os computadores aos hubs. Cada computador deve ser conectado a uma porta LAN do hub.
+
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/137c6cc8-9582-4c13-a457-7a4de5c34970)
+
 Configure o roteador. Isso inclui atribuição de um endereço IP ao roteador, configuração da máscara de rede e configuração do gateway.
-Configure os switches. Isso inclui atribuição de um endereço IP a cada switch, configuração da máscara de rede e configuração do gateway.
-Configure os hubs. Isso inclui atribuição de um endereço IP a cada hub, configuração da máscara de rede e configuração do gateway.
+![Captura de tela 2023-12-04 223407](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/479a204f-03cc-4e41-a285-a3f60b010577)
+
+![Captura de tela 2023-12-04 223401](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/8397c77b-a8df-46ba-90fc-c65a0917407d)
+
+![Captura de tela 2023-12-04 223354](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/fd01a06a-ca63-43ec-9792-d68c0a4ef26f)
+
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/592e0fc0-e235-4663-9e26-f38bb37bb61c)
+
+
+Configure os computadores. Isso inclui atribuição de um endereço IP a cada computador, configuração da máscara de rede e configuração do gateway.
+
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/4138b540-40a9-413e-a220-67321033be84)
+
+

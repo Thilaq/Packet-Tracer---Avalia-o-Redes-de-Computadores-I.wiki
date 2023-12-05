@@ -108,4 +108,37 @@ Configure os computadores. Isso inclui atribuição de um endereço IP a cada co
 
 ![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/4138b540-40a9-413e-a220-67321033be84)
 
+Teste de ping:
+
+Ocasionalmente a rede 3 falhou em enviar para a Rede 1, mas na maior parte houve sucesso.
+
+![Captura de tela 2023-12-04 225904](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/738c738a-9f16-42e8-9bbc-2ccdd0b6efa5)
+![Captura de tela 2023-12-04 225917](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/4ca505bf-fcd3-4cdb-9852-2a6a0d79b3ab)
+![Captura de tela 2023-12-04 225842](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/3465d9bc-9b9f-441c-b7d2-de5eba9a9cd9)
+
+Simulação
+
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/da09f196-5262-47e6-9a0f-5955d2f048cb)
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/9fc550d6-9559-48cc-91d9-7a5c5686474d)
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/0d06b824-207d-413f-a2e9-bf1f593cda89)
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/471f7343-e8c2-4030-bb6e-b02016530049)
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/78e7d7c3-565f-4b18-820f-6fa190c46b14)
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/411b8177-4c80-4d33-a56f-70ab8d71cbd6)
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/81571746-95e9-48a1-b5fc-4cfb3ffb069d)
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/52ef2bdc-7eca-4870-b4d3-8898a07aef15)
+
+O símbolo de foguinho nos pings indica que o pacote de dados foi entregue ao destino, mas o destino não respondeu. Isso pode significar várias coisas, incluindo:
+
+    O destino está desligado.
+    O destino está com problemas de conectividade.
+    O destino está com problemas de processamento.
+
+O símbolo de x nos pings indica que o pacote de dados foi perdido. Isso pode significar várias coisas, incluindo:
+
+    O pacote de dados foi perdido durante a transmissão.
+    O pacote de dados foi descartado pelo roteador ou switch.
+    O destino não está recebendo os pacotes de dados.
+    Ou algum problema com o próprio Packet Tracer.
+
+
 

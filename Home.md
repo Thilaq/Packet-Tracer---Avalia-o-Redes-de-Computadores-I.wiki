@@ -140,5 +140,53 @@ O símbolo de x nos pings indica que o pacote de dados foi perdido. Isso pode si
     O destino não está recebendo os pacotes de dados.
     Ou algum problema com o próprio Packet Tracer.
 
+Arraste e solte os seguintes dispositivos para o espaço de trabalho:
 
+    1 Roteador.
+    1 Switch.
+    1 Terminação Serial para cada roteador.
+    2 Dispositivos Wireless.
+    1 Dispositivo Server.
+    20 PCs (por exemplo, PC1 a PC10).
+    5 Notebooks (por exemplo, NB1 a NB5).
 
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/567c28fd-ee3e-4235-bad4-cc9dd136de6c)
+
+    Conecte os PCs, e o Server aos Switch.
+
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/060d7b13-37ae-4ffb-a21c-9fdfb8ee22fa)
+
+    Conecte o Switch ao Roteador.
+
+    Conecte os Roteadores usando os Dispositivos de Terminação Serial.
+
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/e289f115-8613-4b54-8961-8a850ce99078)
+
+    Conecte os Dispositivos Wireless aos Switches.
+
+    Configure os endereços IP nos Notebooks Classe B.
+
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/d94fe958-3278-449a-a4b2-d367656b272b)
+
+    No Server, configure o serviço DHCP para distribuir endereços IP Classe A para os PCs.
+
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/e7076605-b82e-4305-8c7d-d7d9cf0730c9)
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/c2a5cdd2-e963-471f-bb29-235c577246d5)
+
+    Configure os Dispositivos Wireless
+   
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/d5d29a60-adea-49d2-a777-b3d602d78d91)
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/aeee7cc9-c478-443b-8321-e32f04c8fc83)
+
+    
+simulação
+![Captura de tela 2023-12-05 165659](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/41ad8c8f-eab1-4ccb-8ceb-d056b8ba5664)
+![Captura de tela 2023-12-05 165711](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/c33c22dd-22a6-4bf6-ab89-ef31caf37bf3)
+
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/b01fedc6-7365-4be3-bec1-756bebbc720b)
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/5759e659-3ee6-4ecf-a6ca-67516e2b7fab)
+ 
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/222b4e61-2287-4ea6-8561-3af203341663)
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/b5765e03-7081-49b7-93b1-b39d9f8c3875)
+
+após um tempo começou a ter alguns sucessos nos pings 

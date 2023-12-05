@@ -74,3 +74,15 @@ b) Interligar cada rede com 2 HUB's e 3 Switch's;
 c) Realizar os testes de Ping entre todos os computadores e descrever os resultados (Resposta ou Tempo Esgotado).
 
 d) Entre em modo simulação, realize os testes de Ping entre todos os computadores e descrever os resultados.
+
+Conecte os switches ao roteador. Cada switch deve ser conectado a uma porta LAN do roteador.
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/137c6cc8-9582-4c13-a457-7a4de5c34970)
+
+Conecte os hubs aos switches. Cada hub deve ser conectado a duas portas LAN do switch.
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/7edda11d-c48f-4316-a1c8-58c3bdd39ad8)
+
+
+Conecte os computadores aos hubs. Cada computador deve ser conectado a uma porta LAN do hub.
+Configure o roteador. Isso inclui atribuição de um endereço IP ao roteador, configuração da máscara de rede e configuração do gateway.
+Configure os switches. Isso inclui atribuição de um endereço IP a cada switch, configuração da máscara de rede e configuração do gateway.
+Configure os hubs. Isso inclui atribuição de um endereço IP a cada hub, configuração da máscara de rede e configuração do gateway.

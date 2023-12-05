@@ -2,9 +2,13 @@
                         Instituto Federal de Educação, Ciência e Tecnologia do Maranhão (IFMA)
 -------------------------------------------------------------
 Nome: Thiago Lima de Aquino
-Matrícula: [Número da Matrícula]
+
+Matrícula: 20211BCC0011
+
 Curso: Ciência da Computação
+
 Disciplina: Redes de Computadores I
+
 Professor: Paulo Henrique Sousa Barbosa
 
 **Introdução:**

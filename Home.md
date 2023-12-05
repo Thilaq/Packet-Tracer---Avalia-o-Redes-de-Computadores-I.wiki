@@ -89,6 +89,11 @@ Conecte os computadores aos hubs. Cada computador deve ser conectado a uma porta
 
 ![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/137c6cc8-9582-4c13-a457-7a4de5c34970)
 
+Conecte os computadores aos Switches. Cada computador deve ser conectado a uma porta LAN do Switches.
+
+![image](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/278171c7-ca85-4254-864f-c377c8378faf)
+
+
 Configure o roteador. Isso inclui atribuição de um endereço IP ao roteador, configuração da máscara de rede e configuração do gateway.
 ![Captura de tela 2023-12-04 223407](https://github.com/Thilaq/Packet-Tracer---Avalia-o-Redes-de-Computadores-I/assets/84451644/479a204f-03cc-4e41-a285-a3f60b010577)
 
